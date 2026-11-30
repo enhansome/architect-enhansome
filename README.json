@@ -19,7 +19,7 @@
             "open_issues": 9,
             "owner": "sorenduan",
             "repo": "awesome-java-books",
-            "stars": 7101,
+            "stars": 7099,
             "topics": []
           },
           "first_seen": "2026-08-28T13:37:29.153Z"
@@ -147,7 +147,7 @@
                     "open_issues": 37,
                     "owner": "apache",
                     "repo": "skywalking",
-                    "stars": 25034,
+                    "stars": 25036,
                     "topics": [
                       "apm",
                       "dapper",
@@ -180,10 +180,10 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-28T21:21:40Z",
-                    "open_issues": 598,
+                    "open_issues": 597,
                     "owner": "jaegertracing",
                     "repo": "jaeger",
-                    "stars": 23457,
+                    "stars": 23465,
                     "topics": [
                       "cncf",
                       "distributed-tracing",
@@ -212,7 +212,7 @@
                     "open_issues": 216,
                     "owner": "dianping",
                     "repo": "cat",
-                    "stars": 18928,
+                    "stars": 18927,
                     "topics": [
                       "apm",
                       "distributed",
@@ -241,7 +241,7 @@
                     "open_issues": 176,
                     "owner": "openzipkin",
                     "repo": "zipkin",
-                    "stars": 17481,
+                    "stars": 17482,
                     "topics": [
                       "distributed-tracing",
                       "observability",
@@ -264,8 +264,8 @@
                     "id": 25459400,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T07:28:19Z",
-                    "open_issues": 473,
+                    "last_commit": "2026-11-30T08:56:24Z",
+                    "open_issues": 472,
                     "owner": "pinpoint-apm",
                     "repo": "pinpoint",
                     "stars": 13873,
@@ -336,10 +336,10 @@
                     "language": "C++",
                     "license": "GPL-2.0",
                     "last_commit": "2026-11-28T15:32:21Z",
-                    "open_issues": 235,
+                    "open_issues": 236,
                     "owner": "squid-cache",
                     "repo": "squid",
-                    "stars": 3166,
+                    "stars": 3168,
                     "topics": [
                       "ecap",
                       "ftp",
@@ -440,11 +440,11 @@
                 "id": 53127403,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T03:23:28Z",
+                "last_commit": "2026-11-30T06:26:50Z",
                 "open_issues": 123,
                 "owner": "apolloconfig",
                 "repo": "apollo",
-                "stars": 29822,
+                "stars": 29826,
                 "topics": [
                   "config-management",
                   "configuration-management",
@@ -483,8 +483,8 @@
                     "id": 2352744,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-26T11:49:49Z",
-                    "open_issues": 9,
+                    "last_commit": "2026-11-30T08:59:13Z",
+                    "open_issues": 12,
                     "owner": "apereo",
                     "repo": "cas",
                     "stars": 11406,
@@ -547,7 +547,7 @@
                 "open_issues": 185,
                 "owner": "alibaba",
                 "repo": "p3c",
-                "stars": 30862,
+                "stars": 30860,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:37:29.153Z"
@@ -581,7 +581,7 @@
                 "open_issues": 80,
                 "owner": "TeamStuQ",
                 "repo": "skill-map",
-                "stars": 22075,
+                "stars": 22077,
                 "topics": [
                   "programmer",
                   "skillmap",
@@ -615,7 +615,7 @@
                     "open_issues": 50,
                     "owner": "forezp",
                     "repo": "SpringCloudLearning",
-                    "stars": 17887,
+                    "stars": 17885,
                     "topics": [
                       "consul",
                       "eureka",
@@ -659,7 +659,7 @@
                     "open_issues": 9,
                     "owner": "sorenduan",
                     "repo": "awesome-java-books",
-                    "stars": 7101,
+                    "stars": 7099,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:37:29.153Z"
@@ -679,7 +679,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:41:25.019Z",
+    "last_updated": "2026-11-30T10:51:20.916Z",
     "original_repository_info": {
       "archived": false,
       "description": "后端架构师技术图谱",
@@ -691,7 +691,7 @@
       "open_issues": 64,
       "owner": "xingshaocheng",
       "repo": "architect-awesome",
-      "stars": 60843,
+      "stars": 60838,
       "topics": []
     },
     "original_repository_sha": "a9b92bd4a384fd3f620a553a377612983d1ecbad",
