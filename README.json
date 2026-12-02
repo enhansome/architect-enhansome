@@ -143,8 +143,8 @@
                     "id": 45721011,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T14:02:16Z",
-                    "open_issues": 41,
+                    "last_commit": "2026-12-01T18:46:40Z",
+                    "open_issues": 40,
                     "owner": "apache",
                     "repo": "skywalking",
                     "stars": 25039,
@@ -179,11 +179,11 @@
                     "id": 56342508,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T18:07:58Z",
-                    "open_issues": 588,
+                    "last_commit": "2026-12-02T05:44:03Z",
+                    "open_issues": 590,
                     "owner": "jaegertracing",
                     "repo": "jaeger",
-                    "stars": 23474,
+                    "stars": 23481,
                     "topics": [
                       "cncf",
                       "distributed-tracing",
@@ -264,11 +264,11 @@
                     "id": 25459400,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T10:08:37Z",
-                    "open_issues": 472,
+                    "last_commit": "2026-12-02T07:53:53Z",
+                    "open_issues": 470,
                     "owner": "pinpoint-apm",
                     "repo": "pinpoint",
-                    "stars": 13875,
+                    "stars": 13877,
                     "topics": [
                       "agent",
                       "apm",
@@ -313,7 +313,7 @@
                     "open_issues": 149,
                     "owner": "varnishcache",
                     "repo": "varnish-cache",
-                    "stars": 4038,
+                    "stars": 4037,
                     "topics": [
                       "caching",
                       "high-performance",
@@ -335,11 +335,11 @@
                     "id": 24519987,
                     "language": "C++",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-11-28T15:32:21Z",
+                    "last_commit": "2026-12-01T19:08:17Z",
                     "open_issues": 236,
                     "owner": "squid-cache",
                     "repo": "squid",
-                    "stars": 3172,
+                    "stars": 3173,
                     "topics": [
                       "ecap",
                       "ftp",
@@ -444,7 +444,7 @@
                 "open_issues": 123,
                 "owner": "apolloconfig",
                 "repo": "apollo",
-                "stars": 29826,
+                "stars": 29830,
                 "topics": [
                   "config-management",
                   "configuration-management",
@@ -483,11 +483,11 @@
                     "id": 2352744,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T09:28:13Z",
-                    "open_issues": 11,
+                    "last_commit": "2026-12-02T21:40:11Z",
+                    "open_issues": 4,
                     "owner": "apereo",
                     "repo": "cas",
-                    "stars": 11408,
+                    "stars": 11411,
                     "topics": [
                       "authentication",
                       "authorization",
@@ -547,7 +547,7 @@
                 "open_issues": 185,
                 "owner": "alibaba",
                 "repo": "p3c",
-                "stars": 30859,
+                "stars": 30860,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:37:29.153Z"
@@ -581,7 +581,7 @@
                 "open_issues": 80,
                 "owner": "TeamStuQ",
                 "repo": "skill-map",
-                "stars": 22079,
+                "stars": 22080,
                 "topics": [
                   "programmer",
                   "skillmap",
@@ -615,7 +615,7 @@
                     "open_issues": 50,
                     "owner": "forezp",
                     "repo": "SpringCloudLearning",
-                    "stars": 17888,
+                    "stars": 17887,
                     "topics": [
                       "consul",
                       "eureka",
@@ -679,7 +679,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:23:17.674Z",
+    "last_updated": "2026-12-02T23:38:35.186Z",
     "original_repository_info": {
       "archived": false,
       "description": "后端架构师技术图谱",
@@ -691,7 +691,7 @@
       "open_issues": 64,
       "owner": "xingshaocheng",
       "repo": "architect-awesome",
-      "stars": 60829,
+      "stars": 60826,
       "topics": []
     },
     "original_repository_sha": "a9b92bd4a384fd3f620a553a377612983d1ecbad",
